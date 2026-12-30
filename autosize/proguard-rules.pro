@@ -20,8 +20,8 @@
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
 
--keep class me.jessyan.autosize.** { *; }
--keep interface me.jessyan.autosize.** { *; }
+-keep class com.quynhkuz.autosize.** { *; }
+-keep interface com.quynhkuz.autosize.** { *; }
 
 # AutoSizeConfig looks these classes up by name to detect AndroidX and the support library
 -keepnames class androidx.fragment.app.FragmentActivity

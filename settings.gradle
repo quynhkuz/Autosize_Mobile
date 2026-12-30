@@ -16,4 +16,4 @@ dependencyResolutionManagement {
 
 rootProject.name = 'AndroidAutoSize'
 
-include ':demo', ':demo-subunits', ':demo-androidx', ':autosize'
+include ':autosize'

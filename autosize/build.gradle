@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = 'me.jessyan.autosize'
+    namespace = 'com.quynhkuz.autosize'
     compileSdk = rootProject.compileSdkVersion
     enableKotlin = false
 
@@ -49,7 +49,7 @@ publishing {
             }
             pom {
                 name = 'AndroidAutoSize'
-                url = 'https://github.com/JessYanCoding/AndroidAutoSize'
+                url = 'https://github.com/quynhkuz/Autosize_Mobile'
                 licenses {
                     license {
                         name = 'The Apache License, Version 2.0'
